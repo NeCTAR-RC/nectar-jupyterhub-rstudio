@@ -1,5 +1,5 @@
 PROJECT=jupyter-rstudio-notebook
-REPO=registry.rc.nectar.org.au/nectar
+REPO=registry.rc.nectar.org.au/nectar-jupyterhub
 
 SHA=$(shell git rev-parse --verify --short HEAD)
 TAG_PREFIX=
